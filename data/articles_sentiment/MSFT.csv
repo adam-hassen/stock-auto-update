@@ -1702,3 +1702,8 @@ TradeGate sits between an AI agent (or strategy loop) and a paper/sandbox broker
 43410155c447d0ea,MSFT,Microsoft,2026-11-30,Pypi.org,newsapi,myopenfund-market-data added to PyPI,"myopenfund-market-data added to PyPI. Market-data producer for MyOpenFund. It fetches daily prices,
 corporate actions and identifiers through pluggable source adapters, keeps every raw answer in an
 immutable archive, maps provider symb… [+28899 chars]",0.0,neutral,0.945,1.58,0.0,https://pypi.org/project/myopenfund-market-data/,2026-12-01 09:14:07,2026-12-01
+4b7f5b731d5cf2d1,MSFT,Microsoft,2026-11-30,CNBC,newsapi,Jim Cramer says Anthropic's stock rebound 'changes everything' for the market,"Jim Cramer says Anthropic's stock rebound 'changes everything' for the market. Anthropic's stock has its mojo back after a rocky first few days of trading, benefiting the broader artificial intelligence trade, CNBC's Jim Cramer said Monday. 
+""This stock, not Nvidia, has become… [+3105 chars]",0.902,positive,0.902,2.38,2.143,https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html,2026-12-02 15:55:49,2026-12-02
+9e39ae01f7f264eb,MSFT,Microsoft,2026-11-30,Pypi.org,newsapi,deephaven-massive added to PyPI,"deephaven-massive added to PyPI. Market data from Massive as live and historical
+Deephaven tables, for traders and quants who work in Python.
+<ul><li>Research faster. A year of bars, or every listed US stock on one day, is one lin… [+25818 chars]",0.0,neutral,0.916,1.58,0.0,https://pypi.org/project/deephaven-massive/,2026-12-02 15:55:49,2026-12-02
